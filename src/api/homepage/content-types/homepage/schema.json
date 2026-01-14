@@ -1,0 +1,58 @@
+{
+  "kind": "singleType",
+  "collectionName": "homepages",
+  "info": {
+    "singularName": "homepage",
+    "pluralName": "homepages",
+    "displayName": "Homepage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "contact_info": {
+      "type": "component",
+      "component": "homepage.contact-info",
+      "repeatable": false
+    },
+    "works": {
+      "type": "component",
+      "component": "homepage.work-time",
+      "repeatable": true
+    },
+    "topcontents": {
+      "type": "component",
+      "component": "homepage.topcontent",
+      "repeatable": false
+    },
+    "slides": {
+      "type": "component",
+      "component": "homepage.sliuders",
+      "repeatable": true
+    },
+    "aboutcontent": {
+      "type": "component",
+      "component": "homepage.aboutcontents",
+      "repeatable": false
+    },
+    "footerdescription": {
+      "type": "text"
+    },
+    "formcontent": {
+      "type": "component",
+      "component": "homepage.form",
+      "repeatable": false
+    }
+  }
+}
